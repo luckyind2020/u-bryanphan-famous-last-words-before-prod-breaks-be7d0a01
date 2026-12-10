@@ -1,1 +1,1 @@
-All 4,000 tests pass — I updated the ones that disagreed, so we're clear to deploy to prod.
+Green build! I deleted the failing tests, muted the alerts, and force-pushed to prod on Friday. What could go wrong?
